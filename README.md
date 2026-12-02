@@ -35,7 +35,7 @@ Message delivery is subject to your mobile carrier’s network availability. Car
 
 ## Privacy
 
-Your information is handled in accordance with the **Classic Motor Sports SMS Privacy Policy**, available at [**[insert public privacy policy URL]**.](https://github.com/gotoconnecttestuser-arch/ClassicMotorSports_PP)
+Your information is handled in accordance with the **Classic Motor Sports SMS Privacy Policy**, available at https://github.com/gotoconnecttestuser-arch/ClassicMotorSports_PP
 
 ## Contact us
 
