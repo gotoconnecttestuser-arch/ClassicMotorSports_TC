@@ -4,7 +4,14 @@
 
 ## Program description
 
-By agreeing to receive text messages from Classic Motor Sports, you may receive conversational messages about appointment scheduling, service updates, order information, and customer support.
+By opting in to receive SMS messages from Classic Motor Sports, you agree to receive conversational text messages related to your interactions with our business.
+
+Message type: Conversational text messages only.
+Message frequency: Message frequency may vary. On average, 5-10 messages per week.
+Consent: By providing your mobile number, you consent to receive SMS messages from Classic Motor Sports.
+Opt-out: You can opt out at any time by replying STOP to any message.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/ClassicMotorSports_PP
 
 ## Consent
 
